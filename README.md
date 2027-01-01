@@ -194,7 +194,7 @@ saltay-kokpit/
 │   ├── 03-anayasa.md            yükleme politikası, bölümler, K0-K5, trafik ışığı, bakım
 │   ├── 04-dosya-sistemi.md      Aktif/Arşiv, teslim klasörü, geri-dönülebilir taşıma, yedek, HANDOFF
 │   ├── 05-hooklar.md            her hook'un nedeni, kendini ölçen index, tek kısa hatırlatma
-│   ├── 06-skill-agent-mcp.md    skill varsayılan değil, subagent, MCP, oturum başı yük
+│   ├── 06-skill-agent-mcp.md    skill ne zaman çağrılır, subagent, MCP, oturum başı yük
 │   ├── 07-guvenlik-ve-yayin.md  kod güvenliği asgarisi, log silme yasağı, GitHub hijyeni
 │   ├── 08-windows.md            iki kabuk, UTF-8, Bash tool tuzakları, Python, ASCII dışı yollar
 │   ├── 09-sss.md                sorun giderme, v1.0'dan yükseltme
@@ -232,8 +232,8 @@ saltay-kokpit/
 | K1 | Literal yorum | "Sıfırdan" = %100, "denesene" = test, "kullanma" = yasak |
 | K2 | Otonom devam | İzin sorma; gerçek tercih (A/B/C) ve 🔴 risk sorulabilir; yapabildiğin işi kullanıcıya atma |
 | K3 | Riski sıkı değerlendir | Silme/deploy öncesi vault grep + kullanıcı yolunu simüle et; bu bilgisayardaki tarayıcıyı sür |
-| K4 | Skill varsayılan değil | Sende olmayan, işe/sürüme özgü bilgi veriyorsa çağır; genel öğütse çağırma |
-| K5 | Scope dar | Fiil + nesne; "daha iyi olur" ile genişletme yok; yan konuyu sessizce ölç, sonda raporla |
+| K4 | Skill araçtır, karar sende | İşe/sürüme özgü bilgi veriyorsa çağır, tek bir tasarım skill'i seç; öğüdü körü körüne izleme |
+| K5 | Kapsam dar, düşünce geniş | İstenmeyen iş eklenmez; istenen işin içinde kusur bütün işte aranır ve saklanmadan düzeltilir |
 
 **Trafik ışığı:** 🟢 düzenle, oku, test et, kendi sitene doğrulanmış deploy: sorma · 🟡 refactor, DNS,
 şema: yap, raporla · 🔴 para, geri alınamaz silme, yasal, müşterinin canlı sitesi, public yayın,

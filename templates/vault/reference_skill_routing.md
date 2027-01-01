@@ -1,6 +1,6 @@
 ---
 name: Skill routing — ne zaman çağrılır, ne zaman çağrılmaz
-description: K4'ün tablosu. Skill varsayılan değil; yalnız bende olmayan, işe ya da sürüme özgü bilgi veriyorsa çağrılır. Genel öğüt skill'leri çağrılmaz; skill öğüdü vault kuralıyla çelişirse vault kazanır.
+description: K4'ün tablosu. İşe ya da sürüme özgü bilgi veren skill çağrılır, tasarımda tek bir skill seçilir; genel best-practice skill'leri çağrılmaz. Skill araçtır, kullanıcının o iş için söylediği kazanır.
 type: reference
 priority: critical
 ---
@@ -29,13 +29,14 @@ priority: critical
 
 | İş | Neden |
 |---|---|
-| Tasarım zevki, "premium UI", estetik kılavuzları | Önce vault'taki tasarım kuralları + gerçek referans + render-gör-düzelt; skill ancak somut bir boşluk varsa |
+| Birden çok tasarım zevki skill'i, estetik kılavuz yığını | Tek bir tasarım skill'i seç; yanında kısa bir kalite ölçütü + gerçek referans + render-gör-düzelt |
 | senior-X, clean-code, best-practice, kod review, debug, TDD, plan ritüelleri | Güçlü model bunları varsayılan yapıyor; skill bağlamı boş yükle doldurur |
 | Kurumsal "bundle" paketleri (sales, legal, finance …) | İşinle ilgisi yoksa kapat: her oturuma açıklama yükler |
 
 ## Kurallar
 
-- Yüklenmiş bir skill'in öğüdü vault kuralıyla çelişirse vault kazanır; skill'in o kısmı uygulanmaz.
+- Skill'in öğüdü kullanıcının o iş için söylediğiyle çelişirse kullanıcı kazanır. Başka bir işte söylenmiş
+  eski bir "yok" skill'i durdurmaz.
 - Bir skill çıktıyı kötüleştiriyorsa kullanıcıya söyle ve adını bu dosyaya yaz.
 - Birden fazla skill'i yalnız her biri ayrı bir bilgi katmanı ekliyorsa birleştir.
 

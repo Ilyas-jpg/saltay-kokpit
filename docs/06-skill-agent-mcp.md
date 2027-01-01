@@ -63,8 +63,9 @@ Kuralın üç evresi var; üçü de olaydan doğdu.
 
 Güncel kural:
 
-- **Araştırma ve soru-cevapta ajan açma.** Tek mesajda 5-8 paralel arama ya da sayfa aç, kısa turlarla
-  ilerle, her turun arasına bir satır ilerleme yaz. Hedefli aramalar saniyeler içinde döner.
+- **Soru-cevap ve dar araştırma kendin.** Tek mesajda 5-8 paralel arama ya da sayfa aç, kısa turlarla
+  ilerle, her turun arasına bir satır ilerleme yaz. Birbirinden bağımsız kollara ayrılan geniş araştırmada
+  arka plan ajanı serbesttir; arka plan görevleri açıksa `Agent` artık mesajı bloklamaz.
 - **Ajan yalnız büyük, bağımsız işte:** birbirinden bağımsız modül ya da sayfa yazımı, salt-okuma
   paralel kontroller. Aynı dosyalara dokunan ajanlar, belirsiz brief ve tek cümlelik görev kötü gider.
 - Prompta **süre sınırı** yaz ("en fazla 15 dakika ve 12 arama; süre dolunca elindekiyle bitir"),

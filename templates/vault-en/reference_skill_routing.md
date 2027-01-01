@@ -1,6 +1,6 @@
 ---
 name: Skill routing — when to call, when not to
-description: The table behind K4. A skill is not a default; call it only if it gives knowledge I don't have that is specific to the job or the version. General-advice skills are not called; if a skill's advice conflicts with a vault rule, the vault wins.
+description: The table behind K4. Call a skill that gives job- or version-specific knowledge, pick a single design skill; generic best-practice skills are not called. A skill is a tool; what the user said for this job wins.
 type: reference
 priority: critical
 ---
@@ -29,13 +29,14 @@ priority: critical
 
 | Job | Why |
 |---|---|
-| Design taste, "premium UI", aesthetic guides | First the design rules in your vault + real references + render-look-fix; a skill only for a concrete gap |
+| Several design-taste skills, piles of aesthetic guides | Pick one design skill; next to it a short quality bar + real references + render-look-fix |
 | senior-X, clean-code, best practice, code review, debugging, TDD, planning rituals | A strong model does these by default; the skill fills the context with dead weight |
 | Corporate "bundle" packs (sales, legal, finance …) | Turn them off if unrelated to your work: they load descriptions into every session |
 
 ## Rules
 
-- If a loaded skill's advice conflicts with a vault rule, the vault wins; that part of the skill is not applied.
+- If a skill's advice conflicts with what the user said for this job, the user wins. An old "don't" from
+  another job does not stop the skill.
 - If a skill makes the output worse, tell the user and write its name in this file.
 - Combine several skills only when each adds a separate layer of knowledge.
 

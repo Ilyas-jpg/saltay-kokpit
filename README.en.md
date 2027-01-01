@@ -227,8 +227,8 @@ saltay-kokpit/
 | K1 | Literal interpretation | "From scratch" = 100 %, "just try" = test, "don't use" = banned |
 | K2 | Continue autonomously | Never ask for permission; genuine A/B/C preferences and 🔴 risks may be asked; never hand the user work you can do |
 | K3 | Assess risk strictly | Before delete/deploy: grep the vault + simulate the user's path; drive the browser on this computer |
-| K4 | A skill is not a default | Call it if it gives knowledge you lack, specific to the job/version; not for general advice |
-| K5 | Narrow scope | Verb + object; no widening via "it would be better"; measure side issues silently, report at the end |
+| K4 | A skill is a tool, the decision is yours | Call it for job/version-specific knowledge, pick one design skill; never follow advice blindly |
+| K5 | Narrow scope, wide thinking | No unrequested work; inside the job a flaw is looked for everywhere and fixed, never hidden |
 
 **Traffic light:** 🟢 edit, read, test, verified deploys on your own sites: don't ask · 🟡 refactor, DNS,
 schema: do it, report it · 🔴 money, irreversible deletion, legal, a client's live site, public

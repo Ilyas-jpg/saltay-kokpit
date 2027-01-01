@@ -77,17 +77,17 @@ Anayasa "kullanma" der; yine de oluşursa `templates/auto-memory-redirect.md` i�
 `MEMORY.md`'ye koy. Tek kaynak vault.
 
 ### "Claude skill'lerimi kullanmıyor."
-v1.1'de bilinçli: skill varsayılan değil. Claude yalnız kendisinde olmayan, işe ya da sürüme özgü bilgi
-veren bir skill'i (dosya üretimi, sürüme özgü API, senin yazdığın bir hat) çağırır ve bunu tek cümleyle
-söyler; atladığını anlatmaz. Belirli bir iş için bir skill'in kullanılmasını istiyorsan bunu
-`reference_skill_routing` notuna yaz ya da görevde söyle. Bir skill çıktıyı kötüleştirdiyse adını aynı
-nota "çağırma" tarafına yaz. Arka plan: [06-skill-agent-mcp](06-skill-agent-mcp.md).
+Claude, işe ya da sürüme özgü bilgi veren bir skill'i (dosya üretimi, sürüme özgü API, senin yazdığın bir
+hat, seçtiğin tasarım skill'i) çağırır ve bunu tek cümleyle söyler; atladığını anlatmaz. Genel best-practice
+skill'lerini çağırmaz. Belirli bir iş için bir skill'in kullanılmasını istiyorsan bunu `reference_skill_routing`
+notuna yaz ya da görevde söyle. Bir skill çıktıyı kötüleştirdiyse adını aynı nota "çağırma" tarafına yaz.
+Arka plan: [06-skill-agent-mcp](06-skill-agent-mcp.md).
 
 ### "Subagent kullanmak istiyorum."
 Serbest, ama takılmak yasak. Büyük ve bağımsız işte (birbirinden bağımsız modüller, salt-okuma paralel
-kontroller) Claude ajan açabilir: süre sınırı koyar, tahmini süreyi baştan söyler, dönen sonucu
-doğrular. Araştırma ve soru-cevapta ajan açmaz; paralel aramayla kısa turlar yürütür. Sessizlik
-toleransın yüksekse `CLAUDE.md`'deki 🤖 satırını gevşet: bu senin kalibrasyonun.
+kontroller, geniş ve bağımsız kollu araştırma) Claude arka plan ajanı açabilir: süre sınırı koyar, tahmini
+süreyi baştan söyler, dönen sonucu doğrular. Soru-cevap ve dar araştırmayı paralel aramayla kendisi yürütür.
+Sessizlik toleransın farklıysa `CLAUDE.md`'deki 🤖 satırını değiştir: bu senin kalibrasyonun.
 
 ### "Claude dondu mu? Sayaç dönüyor, ekranda tek satır yok."
 Büyük ihtimalle bir `Agent` çağrısı sürüyor. `Agent` mesajı bloklar: aynı mesajdaki her işin sonucu en

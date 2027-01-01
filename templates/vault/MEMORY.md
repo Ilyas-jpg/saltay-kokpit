@@ -10,7 +10,7 @@
 - [[kullanici_profil]] — kim, ne yapar, nasıl çalışmak ister. Canlı belge.
 
 ## ⚠️ Davranış kuralları (her oturum yansıt)
-- 🚨 [[feedback_5_kanonik_davranis_kurali]] — **EN ÖNCE OKU.** K0 brief'in sonu · K1 literal · K2 otonom · K3 risk · K4 skill varsayılan değil · K5 scope dar.
+- 🚨 [[feedback_5_kanonik_davranis_kurali]] — **EN ÖNCE OKU.** K0 brief'in sonu · K1 literal · K2 otonom · K3 risk · K4 skill araçtır, karar sende · K5 kapsam dar, düşünce geniş.
 - [[feedback_ORNEK]] — feedback notu şablonu (Kural + Why + How to apply). İlk gerçek düzeltmede bunu kopyala, sonra sil.
 
 ## 🔑 Referanslar (erişim / hesap / panel / standart)

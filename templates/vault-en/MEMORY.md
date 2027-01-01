@@ -10,7 +10,7 @@
 - [[user_profile]] — who, what they do, how they want to work. Living document.
 
 ## ⚠️ Behaviour rules (reflect in every session)
-- 🚨 [[feedback_5_canonical_rules]] — **READ FIRST.** K0 the brief's end · K1 literal · K2 autonomous · K3 risk · K4 a skill is not a default · K5 narrow scope.
+- 🚨 [[feedback_5_canonical_rules]] — **READ FIRST.** K0 the brief's end · K1 literal · K2 autonomous · K3 risk · K4 a skill is a tool · K5 narrow scope, wide thinking.
 - [[feedback_EXAMPLE]] — feedback note template (Rule + Why + How to apply). Copy it for the first real correction, then delete it.
 
 ## 🔑 References (access / accounts / panels / standards)

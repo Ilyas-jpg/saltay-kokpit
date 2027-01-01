@@ -64,11 +64,12 @@ her satır şu testi geçmeli: *her oturumda, her klasörde geçerli mi ve model
 - **K3 — Riski sıkı değerlendir.** Silme/deploy/cihaz öncesi vault grep + kullanıcı yolunu simüle et.
   v1.1 eki: tarayıcı otomasyonunda `onThisComputer` alanına bak; `isLocal` yalnız işletim sistemi
   eşleşmesidir ([10-dersler](10-dersler.md) #27).
-- **K4 — Skill varsayılan değil (v1.1).** Yalnız sende olmayan, işe ya da sürüme özgü bilgi veriyorsa
-  çağır; genel öğüt veren skill'i çağırma; skill öğüdü vault kuralıyla çelişirse vault kazanır.
-  v1.0'daki "Tier 1 çağır, her görevde kararı söyle" hali iki olayla değişti (#22, #24).
-- **K5 — Scope dar.** Fiil + nesne. "Daha iyi olur" ile genişletme yok. v1.1 eki: yan konuları iş
-  kalemi gibi anlatma; sessizce ölç, sonda 2-3 satırla raporla.
+- **K4 — Skill araçtır, karar sende.** İşe ya da sürüme özgü bilgi veriyorsa çağır, tasarımda tek bir
+  skill seç. Öğüdü işe ya da kullanıcının zevkine uymuyorsa uygulama; körü körüne izlenen skill de kötü iş
+  çıkarır. Genel best-practice skill'i çağrılmaz.
+- **K5 — Kapsam dar, düşünce geniş.** İstenmeyen iş eklenmez, yan konu sonda 2-3 satırla
+  raporlanır. İstenen işin içinde ise bir kusur görülünce aynısı bütün işte aranır; saklanmaz,
+  etrafından dolanılmaz, düzeltilir.
 
 Neden bu beşi? Yazarın vault'undaki ilk 33 feedback'in 12'si davranışsaldı ve hepsi bu beşten birine
 indirgeniyordu. Beşi ezberlemek on ikiyi hatırlamaktan kolay; hata olunca "hangisi tetiklenmedi?"

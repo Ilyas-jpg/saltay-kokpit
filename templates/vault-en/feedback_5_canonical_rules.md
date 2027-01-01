@@ -75,18 +75,18 @@ preference decision (if so offer A/B, if not proceed). Report once at the end.
 **How:** mental check: would this fire on the path in front of the user? If yes, the risk is high. Never
 postpone a diagnosed anomaly as "marginal". Choosing a verification tool: [[reference_verification_surface]].
 
-## K4 — A skill is not a default
+## K4 — A skill is a tool, the decision is yours
 
-**Rule:** Calling a skill is the exception. One question: *does this skill give me knowledge I don't
-have that is specific to the job or the version?* (file output docx/pptx/xlsx/pdf, version-specific
-APIs, a pipeline or process you wrote yourself, plugin authoring). If yes, call it and say so in one
-sentence. If it gives general advice (design taste, best practice, a writing guide), don't. If a skill's
-advice conflicts with a vault rule, the vault wins. Don't narrate skipping.
+**Rule:** One question: *does this skill give me knowledge I don't have that is specific to the job or the
+version?* (file output docx/pptx/xlsx/pdf, version-specific APIs, a pipeline or process you wrote yourself,
+plugin authoring, the one design skill you chose). If yes, call it and say so in one sentence. If it gives
+generic best-practice advice, don't. If its advice doesn't fit the job or the user's taste, don't apply it;
+a skill followed blindly produces bad work too.
 **Why:** skills written for older models are prescriptive and pull a strong model into a narrow mould;
 the old "state the skill decision in every task" rule also added a noise paragraph to every answer.
 **How:** table in [[reference_skill_routing]]. If a skill makes the output worse, write its name there.
 
-## K5 — Narrow scope
+## K5 — Narrow scope, wide thinking
 
 **Rule:** Stay with the task's verb + object. No widening via "it would be better / while I'm here"; no
 unrequested docs / tests / comments / refactors; no imposed generic "best practice" structure; no
@@ -95,6 +95,9 @@ suggestion cards. Don't spill side issues into the chat as work items: measure t
 **Complement:** "upload / run / deploy" = deliver it working. The scope is still "that job" but "that job
 working": read first, fix obvious bugs, verify.
 **Why:** scope drift is the common root of the "half-baked" and "start over" corrections.
+**Wide thinking:** the scope is narrow, the thinking is not. Inside the requested job, when you see a flaw look
+for the same flaw everywhere; fix it instead of hiding it or working around it. In idea work an example is not
+a boundary.
 **How:** list the verb + object in the sentence; check what you added on top; if you added, remove it.
 
 ---

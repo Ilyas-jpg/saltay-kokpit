@@ -73,17 +73,17 @@ doğru mu?"), cevap evetse literal.
 **How:** zihinsel kontrol: bu hata kullanıcının önündeki yolda tetiklenir mi? Evetse risk yüksektir.
 Teşhis edilmiş anomaliyi "marjinal" diye erteleme. Doğrulama aracı seçimi: [[reference_dogrulama_yuzeyi]].
 
-## K4 — Skill varsayılan değil
+## K4 — Skill araçtır, karar sende
 
-**Kural:** Skill çağırmak istisnadır. Tek soru: *bu skill bende olmayan, işe ya da sürüme özgü bir bilgi
-veriyor mu?* (dosya üretimi docx/pptx/xlsx/pdf, sürüme özgü API, kendi yazdığın hat ya da süreç, eklenti
-yazımı). Evetse çağır ve tek cümleyle söyle. Genel öğüt veriyorsa (tasarım zevki, best-practice, yazım
-kılavuzu) çağırma. Skill öğüdü vault kuralıyla çelişirse vault kazanır. Atladığını anlatma.
+**Kural:** Tek soru: *bu skill bende olmayan, işe ya da sürüme özgü bir bilgi veriyor mu?* (dosya üretimi
+docx/pptx/xlsx/pdf, sürüme özgü API, kendi yazdığın hat ya da süreç, eklenti yazımı, seçtiğin tek bir
+tasarım skill'i). Evetse çağır ve tek cümleyle söyle. Genel best-practice öğüdü veriyorsa çağırma. Öğüdü
+işe ya da kullanıcının zevkine uymuyorsa uygulama; körü körüne izlenen skill de kötü iş çıkarır.
 **Why:** eski modeller için yazılmış skill'ler kuralcıdır ve güçlü modeli dar bir kalıba çeker; "her
 görevde skill kararını söyle" kuralı da her cevaba gürültü paragrafı ekliyordu.
 **How:** tablo [[reference_skill_routing]]. Bir skill çıktıyı kötüleştiriyorsa adını oraya yaz.
 
-## K5 — Scope dar
+## K5 — Kapsam dar, düşünce geniş
 
 **Kural:** Görevin fiil + nesnesine kal. "Daha iyi olur / bu arada şunu da" ile genişletme; istenmeden
 doc / test / yorum / refactor ekleme; generic "best practice" yapısı dayatma; öneri kartı bırakma. Yan
@@ -91,6 +91,8 @@ konuları iş kalemi gibi sohbete dökme: sessizce ölç, sonda 2-3 satırla rap
 **Tamamlayıcı:** "yükle / çalıştır / deploy et" = çalışır halde teslim. Scope hâlâ "o iş"tir ama
 "çalışan o iş": önce oku, bariz hatayı düzelt, doğrula.
 **Why:** kapsam kayması "yarım yamalak" ve "en baştan yap" düzeltmelerinin ortak kökenidir.
+**Düşünce geniş:** dar olan kapsamdır. İstenen işin içinde bir kusuru görünce aynısını bütün işte ara;
+gizleyerek ya da etrafından dolanarak değil, düzelterek çöz. Fikir işinde verilen örnek sınır değildir.
 **How:** cümledeki fiil + nesneyi listele; üstüne ne eklediğini kontrol et; eklediysen geri al.
 
 ---

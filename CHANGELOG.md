@@ -6,6 +6,11 @@ Format follows Keep a Changelog; versions follow SemVer.
 ## [Unreleased]
 
 ### Değişti · Changed
+- **Anayasa / Constitution:** modeli daraltan dört kural yeniden yazıldı (TR + EN): K1 (örnek sınır değildir),
+  K4 (skill araçtır; tasarımda tek bir skill seçilir), K5 (kapsam dar, düşünce geniş), subagent (arka planda
+  çalışır, geniş araştırmada serbest). Tasarım notu için öneri: yasak listesi değil kısa kalite ölçütü.
+  Neden: gerçek kullanımda yasaklar birikince farklı işler aynı kalıba inmişti · four rules that narrowed
+  the model were rewritten: K1, K4, K5 and subagents; for design, keep a short quality bar, not a ban list.
 - `SECURITY.md`, `CODE_OF_CONDUCT.md`: güvenlik ve davranış bildirimleri yalnız GitHub'ın özel zafiyet
   bildirimiyle alınır; e-posta adresi kaldırıldı · security and conduct reports go only through GitHub
   private vulnerability reporting; the email address was removed.
